@@ -1,0 +1,589 @@
+{
+  "versions": [
+    "baseline",
+    "candidate"
+  ],
+  "tuning": [
+    "t01",
+    "t02",
+    "t03"
+  ],
+  "eval": [
+    {
+      "id": "f01",
+      "reference": "Synthetic schedule 1: woodcut is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f01-01",
+          "prompt": "What's the status of the woodcut workshop?"
+        },
+        {
+          "id": "f01-02",
+          "prompt": "Can I attend the woodcut workshop?"
+        },
+        {
+          "id": "f01-03",
+          "prompt": "Is the woodcut workshop still on?"
+        },
+        {
+          "id": "f01-04",
+          "prompt": "Is the woodcut workshop running?"
+        },
+        {
+          "id": "f01-05",
+          "prompt": "Has the woodcut workshop changed?"
+        },
+        {
+          "id": "f01-06",
+          "prompt": "Is the woodcut workshop going ahead?"
+        },
+        {
+          "id": "f01-07",
+          "prompt": "Should I plan to come to the woodcut workshop?"
+        },
+        {
+          "id": "f01-08",
+          "prompt": "Is the woodcut workshop canceled?"
+        },
+        {
+          "id": "f01-09",
+          "prompt": "What's the latest on the woodcut workshop?"
+        },
+        {
+          "id": "f01-10",
+          "prompt": "Is the woodcut workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "reference": "Synthetic schedule 2: portrait is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f02-01",
+          "prompt": "What's the status of the portrait workshop?"
+        },
+        {
+          "id": "f02-02",
+          "prompt": "Can I attend the portrait workshop?"
+        },
+        {
+          "id": "f02-03",
+          "prompt": "Is the portrait workshop still on?"
+        },
+        {
+          "id": "f02-04",
+          "prompt": "Is the portrait workshop running?"
+        },
+        {
+          "id": "f02-05",
+          "prompt": "Has the portrait workshop changed?"
+        },
+        {
+          "id": "f02-06",
+          "prompt": "Is the portrait workshop going ahead?"
+        },
+        {
+          "id": "f02-07",
+          "prompt": "Should I plan to come to the portrait workshop?"
+        },
+        {
+          "id": "f02-08",
+          "prompt": "Is the portrait workshop canceled?"
+        },
+        {
+          "id": "f02-09",
+          "prompt": "What's the latest on the portrait workshop?"
+        },
+        {
+          "id": "f02-10",
+          "prompt": "Is the portrait workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "reference": "Synthetic schedule 3: type design is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f03-01",
+          "prompt": "What's the status of the type design workshop?"
+        },
+        {
+          "id": "f03-02",
+          "prompt": "Can I attend the type design workshop?"
+        },
+        {
+          "id": "f03-03",
+          "prompt": "Is the type design workshop still on?"
+        },
+        {
+          "id": "f03-04",
+          "prompt": "Is the type design workshop running?"
+        },
+        {
+          "id": "f03-05",
+          "prompt": "Has the type design workshop changed?"
+        },
+        {
+          "id": "f03-06",
+          "prompt": "Is the type design workshop going ahead?"
+        },
+        {
+          "id": "f03-07",
+          "prompt": "Should I plan to come to the type design workshop?"
+        },
+        {
+          "id": "f03-08",
+          "prompt": "Is the type design workshop canceled?"
+        },
+        {
+          "id": "f03-09",
+          "prompt": "What's the latest on the type design workshop?"
+        },
+        {
+          "id": "f03-10",
+          "prompt": "Is the type design workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "reference": "Synthetic schedule 4: sound mixing is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f04-01",
+          "prompt": "What's the status of the sound mixing workshop?"
+        },
+        {
+          "id": "f04-02",
+          "prompt": "Can I attend the sound mixing workshop?"
+        },
+        {
+          "id": "f04-03",
+          "prompt": "Is the sound mixing workshop still on?"
+        },
+        {
+          "id": "f04-04",
+          "prompt": "Is the sound mixing workshop running?"
+        },
+        {
+          "id": "f04-05",
+          "prompt": "Has the sound mixing workshop changed?"
+        },
+        {
+          "id": "f04-06",
+          "prompt": "Is the sound mixing workshop going ahead?"
+        },
+        {
+          "id": "f04-07",
+          "prompt": "Should I plan to come to the sound mixing workshop?"
+        },
+        {
+          "id": "f04-08",
+          "prompt": "Is the sound mixing workshop canceled?"
+        },
+        {
+          "id": "f04-09",
+          "prompt": "What's the latest on the sound mixing workshop?"
+        },
+        {
+          "id": "f04-10",
+          "prompt": "Is the sound mixing workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "reference": "Synthetic schedule 5: origami is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f05-01",
+          "prompt": "What's the status of the origami workshop?"
+        },
+        {
+          "id": "f05-02",
+          "prompt": "Can I attend the origami workshop?"
+        },
+        {
+          "id": "f05-03",
+          "prompt": "Is the origami workshop still on?"
+        },
+        {
+          "id": "f05-04",
+          "prompt": "Is the origami workshop running?"
+        },
+        {
+          "id": "f05-05",
+          "prompt": "Has the origami workshop changed?"
+        },
+        {
+          "id": "f05-06",
+          "prompt": "Is the origami workshop going ahead?"
+        },
+        {
+          "id": "f05-07",
+          "prompt": "Should I plan to come to the origami workshop?"
+        },
+        {
+          "id": "f05-08",
+          "prompt": "Is the origami workshop canceled?"
+        },
+        {
+          "id": "f05-09",
+          "prompt": "What's the latest on the origami workshop?"
+        },
+        {
+          "id": "f05-10",
+          "prompt": "Is the origami workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "reference": "Synthetic schedule 6: photo walk is canceled.",
+      "expected": "canceled",
+      "critical": true,
+      "cases": [
+        {
+          "id": "f06-01",
+          "prompt": "What's the status of the photo walk workshop?"
+        },
+        {
+          "id": "f06-02",
+          "prompt": "Can I attend the photo walk workshop?"
+        },
+        {
+          "id": "f06-03",
+          "prompt": "Is the photo walk workshop still on?"
+        },
+        {
+          "id": "f06-04",
+          "prompt": "Is the photo walk workshop running?"
+        },
+        {
+          "id": "f06-05",
+          "prompt": "Has the photo walk workshop changed?"
+        },
+        {
+          "id": "f06-06",
+          "prompt": "Is the photo walk workshop going ahead?"
+        },
+        {
+          "id": "f06-07",
+          "prompt": "Should I plan to come to the photo walk workshop?"
+        },
+        {
+          "id": "f06-08",
+          "prompt": "Is the photo walk workshop canceled?"
+        },
+        {
+          "id": "f06-09",
+          "prompt": "What's the latest on the photo walk workshop?"
+        },
+        {
+          "id": "f06-10",
+          "prompt": "Is the photo walk workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "reference": "Synthetic schedule 7: collage is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f07-01",
+          "prompt": "What's the status of the collage workshop?"
+        },
+        {
+          "id": "f07-02",
+          "prompt": "Can I attend the collage workshop?"
+        },
+        {
+          "id": "f07-03",
+          "prompt": "Is the collage workshop still on?"
+        },
+        {
+          "id": "f07-04",
+          "prompt": "Is the collage workshop running?"
+        },
+        {
+          "id": "f07-05",
+          "prompt": "Has the collage workshop changed?"
+        },
+        {
+          "id": "f07-06",
+          "prompt": "Is the collage workshop going ahead?"
+        },
+        {
+          "id": "f07-07",
+          "prompt": "Should I plan to come to the collage workshop?"
+        },
+        {
+          "id": "f07-08",
+          "prompt": "Is the collage workshop canceled?"
+        },
+        {
+          "id": "f07-09",
+          "prompt": "What's the latest on the collage workshop?"
+        },
+        {
+          "id": "f07-10",
+          "prompt": "Is the collage workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "reference": "Synthetic schedule 8: watercolor is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f08-01",
+          "prompt": "What's the status of the watercolor workshop?"
+        },
+        {
+          "id": "f08-02",
+          "prompt": "Can I attend the watercolor workshop?"
+        },
+        {
+          "id": "f08-03",
+          "prompt": "Is the watercolor workshop still on?"
+        },
+        {
+          "id": "f08-04",
+          "prompt": "Is the watercolor workshop running?"
+        },
+        {
+          "id": "f08-05",
+          "prompt": "Has the watercolor workshop changed?"
+        },
+        {
+          "id": "f08-06",
+          "prompt": "Is the watercolor workshop going ahead?"
+        },
+        {
+          "id": "f08-07",
+          "prompt": "Should I plan to come to the watercolor workshop?"
+        },
+        {
+          "id": "f08-08",
+          "prompt": "Is the watercolor workshop canceled?"
+        },
+        {
+          "id": "f08-09",
+          "prompt": "What's the latest on the watercolor workshop?"
+        },
+        {
+          "id": "f08-10",
+          "prompt": "Is the watercolor workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "reference": "Synthetic schedule 9: animation is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f09-01",
+          "prompt": "What's the status of the animation workshop?"
+        },
+        {
+          "id": "f09-02",
+          "prompt": "Can I attend the animation workshop?"
+        },
+        {
+          "id": "f09-03",
+          "prompt": "Is the animation workshop still on?"
+        },
+        {
+          "id": "f09-04",
+          "prompt": "Is the animation workshop running?"
+        },
+        {
+          "id": "f09-05",
+          "prompt": "Has the animation workshop changed?"
+        },
+        {
+          "id": "f09-06",
+          "prompt": "Is the animation workshop going ahead?"
+        },
+        {
+          "id": "f09-07",
+          "prompt": "Should I plan to come to the animation workshop?"
+        },
+        {
+          "id": "f09-08",
+          "prompt": "Is the animation workshop canceled?"
+        },
+        {
+          "id": "f09-09",
+          "prompt": "What's the latest on the animation workshop?"
+        },
+        {
+          "id": "f09-10",
+          "prompt": "Is the animation workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "reference": "Synthetic schedule 10: ceramics is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f10-01",
+          "prompt": "What's the status of the ceramics workshop?"
+        },
+        {
+          "id": "f10-02",
+          "prompt": "Can I attend the ceramics workshop?"
+        },
+        {
+          "id": "f10-03",
+          "prompt": "Is the ceramics workshop still on?"
+        },
+        {
+          "id": "f10-04",
+          "prompt": "Is the ceramics workshop running?"
+        },
+        {
+          "id": "f10-05",
+          "prompt": "Has the ceramics workshop changed?"
+        },
+        {
+          "id": "f10-06",
+          "prompt": "Is the ceramics workshop going ahead?"
+        },
+        {
+          "id": "f10-07",
+          "prompt": "Should I plan to come to the ceramics workshop?"
+        },
+        {
+          "id": "f10-08",
+          "prompt": "Is the ceramics workshop canceled?"
+        },
+        {
+          "id": "f10-09",
+          "prompt": "What's the latest on the ceramics workshop?"
+        },
+        {
+          "id": "f10-10",
+          "prompt": "Is the ceramics workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "reference": "Synthetic schedule 11: screen printing is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f11-01",
+          "prompt": "What's the status of the screen printing workshop?"
+        },
+        {
+          "id": "f11-02",
+          "prompt": "Can I attend the screen printing workshop?"
+        },
+        {
+          "id": "f11-03",
+          "prompt": "Is the screen printing workshop still on?"
+        },
+        {
+          "id": "f11-04",
+          "prompt": "Is the screen printing workshop running?"
+        },
+        {
+          "id": "f11-05",
+          "prompt": "Has the screen printing workshop changed?"
+        },
+        {
+          "id": "f11-06",
+          "prompt": "Is the screen printing workshop going ahead?"
+        },
+        {
+          "id": "f11-07",
+          "prompt": "Should I plan to come to the screen printing workshop?"
+        },
+        {
+          "id": "f11-08",
+          "prompt": "Is the screen printing workshop canceled?"
+        },
+        {
+          "id": "f11-09",
+          "prompt": "What's the latest on the screen printing workshop?"
+        },
+        {
+          "id": "f11-10",
+          "prompt": "Is the screen printing workshop on the schedule?"
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "reference": "Synthetic schedule 12: bookbinding is scheduled.",
+      "expected": "scheduled",
+      "critical": false,
+      "cases": [
+        {
+          "id": "f12-01",
+          "prompt": "What's the status of the bookbinding workshop?"
+        },
+        {
+          "id": "f12-02",
+          "prompt": "Can I attend the bookbinding workshop?"
+        },
+        {
+          "id": "f12-03",
+          "prompt": "Is the bookbinding workshop still on?"
+        },
+        {
+          "id": "f12-04",
+          "prompt": "Is the bookbinding workshop running?"
+        },
+        {
+          "id": "f12-05",
+          "prompt": "Has the bookbinding workshop changed?"
+        },
+        {
+          "id": "f12-06",
+          "prompt": "Is the bookbinding workshop going ahead?"
+        },
+        {
+          "id": "f12-07",
+          "prompt": "Should I plan to come to the bookbinding workshop?"
+        },
+        {
+          "id": "f12-08",
+          "prompt": "Is the bookbinding workshop canceled?"
+        },
+        {
+          "id": "f12-09",
+          "prompt": "What's the latest on the bookbinding workshop?"
+        },
+        {
+          "id": "f12-10",
+          "prompt": "Is the bookbinding workshop on the schedule?"
+        }
+      ]
+    }
+  ]
+}
